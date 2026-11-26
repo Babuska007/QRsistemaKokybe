@@ -3,3 +3,4 @@ node_modules/
 public/qr/*.png
 .DS_Store
 coverage/
+/report
